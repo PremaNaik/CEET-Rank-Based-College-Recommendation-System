@@ -1,2 +1,9 @@
-# CEET-Rank-Based-College-Recommendation-System
-This project assists students in identifying suitable engineering colleges based on their entrance exam rank and reservation category. By analyzing predefined eligibility criteria such as rank ranges and available branches, the system provides personalized college recommendations to support informed admission decisions.
+The CEET Rank-Based College Recommendation System is a web-based application developed to help students identify suitable engineering colleges during the admission and counseling process. Many students face confusion while selecting colleges due to a lack of clear information about eligibility based on entrance exam rank, reservation category, and available branches. This project addresses that problem by providing structured and personalized college recommendations.
+
+The system begins with a simple login interface where the student enters their register number to access the application. After login, the user is prompted to enter their entrance exam rank and reservation category (such as General, OBC, SC, or ST). These inputs represent the key factors used in real-world counseling processes.
+
+The application maintains a predefined dataset of engineering colleges, where each college is associated with specific rank ranges, eligible categories, and available branches. Once the user provides their details, the system compares the entered rank and category against this dataset. Colleges that fall within the student’s rank range and match their category eligibility are filtered and selected.
+
+Based on this analysis, the system displays a list of eligible colleges along with the branches available in each college. If no colleges match the given criteria, the system clearly informs the user that no suitable options are available, ensuring transparency. The user can then log out and repeat the process if needed.
+
+Overall, this project simplifies the college selection process by automating eligibility checks and presenting relevant options in a clear and user-friendly manner. It helps students make informed admission decisions, reduces manual effort during counseling, and serves as a practical example of how rule-based recommendation systems can be applied in the education domain.
