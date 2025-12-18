@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Recommendation System</title>
+    <link rel="stylesheet" href="Ceet.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>College Recommendation System</h1>
+    <p class="subtitle">Find suitable colleges based on your rank and category</p>
+
+    <form id="loginForm">
+        <label for="loginRegisterNumber">Register Number</label>
+        <input type="text" id="loginRegisterNumber" placeholder="Enter Register Number" required>
+
+        <button type="button" onclick="loginUser()">Login</button>
+    </form>
+
+    <div id="recommendation" style="display:none;">
+        <h2>Recommended Colleges</h2>
+        <p class="info">Based on your rank and category</p>
+
+        <div id="collegeList"></div>
+
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 College Recommendation System</p>
+</footer>
+
+<script src="Ceet.js"></script>
+</body>
+</html>
